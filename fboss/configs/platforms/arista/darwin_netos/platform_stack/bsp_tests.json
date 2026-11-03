@@ -1,1 +1,48 @@
-{}
+{
+  "testData": {
+    "SMB.CPU_BOARD_TEMP_MAX6658": {
+      "hwmonTestData": {
+        "expectedFeatures": [
+          "temp1",
+          "temp2"
+        ]
+      }
+    },
+    "SMB.FAN_CPLD": {
+      "hwmonTestData": {
+        "expectedFeatures": [
+          "fan1",
+          "fan2",
+          "fan3",
+          "fan4",
+          "fan5"
+        ]
+      }
+    },
+    "RACKMON.FS_FAN_SLG4F4527": {
+      "hwmonTestData": {
+        "expectedFeatures": [
+          "fan1"
+        ]
+      }
+    },
+    "PEM.PEM_ECB_MAX5970": {
+      "hwmonTestData": {
+        "expectedFeatures": [
+          "in1",
+          "in2",
+          "curr1",
+          "curr2"
+        ]
+      }
+    },
+    "PEM.PEM_TEMP_MAX6658": {
+      "hwmonTestData": {
+        "expectedFeatures": [
+          "temp1",
+          "temp2"
+        ]
+      }
+    }
+  }
+}
