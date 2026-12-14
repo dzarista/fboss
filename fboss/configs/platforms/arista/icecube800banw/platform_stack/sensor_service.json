@@ -322,6 +322,235 @@
           "compute": "@/1000.0"
         },
         {
+          "name": "SCM_VRM_POS1V1_MEM_VIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in1_input",
+          "type": 1,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_VOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in5_input",
+          "type": 1,
+          "thresholds": {
+            "upperCriticalVal": 1.166,
+            "lowerCriticalVal": 1.067
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_IIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr1_input",
+          "type": 2,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr5_input",
+          "type": 2,
+          "thresholds": {
+            "upperCriticalVal": 25.0,
+            "maxAlarmVal": 20.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_PIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power1_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_POUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power5_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_POS1V1_MEM_TEMP",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/temp1_input",
+          "type": 3,
+          "thresholds": {
+            "upperCriticalVal": 125.0,
+            "maxAlarmVal": 100.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_VIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in2_input",
+          "type": 1,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_VOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in6_input",
+          "type": 1,
+          "thresholds": {
+            "upperCriticalVal": 1.65,
+            "lowerCriticalVal": 0.2,
+            "maxAlarmVal": 1.55
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_IIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr2_input",
+          "type": 2,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr6_input",
+          "type": 2,
+          "thresholds": {
+            "upperCriticalVal": 180.0,
+            "maxAlarmVal": 160.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_PIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power2_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_POUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power6_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_CPU_TEMP",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/temp2_input",
+          "type": 3,
+          "thresholds": {
+            "upperCriticalVal": 125.0,
+            "maxAlarmVal": 100.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_VIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in3_input",
+          "type": 1,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_VOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in7_input",
+          "type": 1,
+          "thresholds": {
+            "upperCriticalVal": 1.3,
+            "lowerCriticalVal": 0.55,
+            "maxAlarmVal": 1.2
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_IIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr3_input",
+          "type": 2,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr7_input",
+          "type": 2,
+          "thresholds": {
+            "upperCriticalVal": 60.0,
+            "maxAlarmVal": 50.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_PIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power3_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_POUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power7_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_SOC_TEMP",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/temp3_input",
+          "type": 3,
+          "thresholds": {
+            "upperCriticalVal": 125.0,
+            "maxAlarmVal": 100.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_VIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in4_input",
+          "type": 1,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_VOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/in8_input",
+          "type": 1,
+          "thresholds": {
+            "upperCriticalVal": 1.3,
+            "lowerCriticalVal": 0.55,
+            "maxAlarmVal": 1.2
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_IIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr4_input",
+          "type": 2,
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/curr8_input",
+          "type": 2,
+          "thresholds": {
+            "upperCriticalVal": 60.0,
+            "maxAlarmVal": 50.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_PIN",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power4_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_POUT",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/power8_input",
+          "type": 0,
+          "compute": "@/1000000.0"
+        },
+        {
+          "name": "SCM_VRM_VDDCR_MISC_TEMP",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/temp4_input",
+          "type": 3,
+          "thresholds": {
+            "upperCriticalVal": 125.0,
+            "maxAlarmVal": 100.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
+          "name": "SCM_VRM_DIE_TEMP",
+          "sysfsPath": "/run/devmap/sensors/SCM_VRM/temp5_input",
+          "type": 3,
+          "thresholds": {
+            "upperCriticalVal": 140.0,
+            "maxAlarmVal": 125.0
+          },
+          "compute": "@/1000.0"
+        },
+        {
           "name": "AMBIENT_TEMP",
           "sysfsPath": "/run/devmap/sensors/AMBIENT_TEMP/temp1_input",
           "type": 3,
@@ -336,8 +565,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in1_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57.6,
-            "lowerCriticalVal": 38.4
+            "upperCriticalVal": 60.0,
+            "lowerCriticalVal": 40.0
           },
           "compute": "@/1000.0"
         },
@@ -346,8 +575,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in2_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57.6,
-            "lowerCriticalVal": 38.4
+            "upperCriticalVal": 60.0,
+            "lowerCriticalVal": 40.0
           },
           "compute": "@/1000.0"
         },
@@ -366,8 +595,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in4_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 3.465,
-            "lowerCriticalVal": 3.135
+            "upperCriticalVal": 3.486,
+            "lowerCriticalVal": 3.154
           },
           "compute": "@/1000.0"
         },
@@ -405,8 +634,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in8_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.26,
-            "lowerCriticalVal": 1.14
+            "upperCriticalVal": 1.281,
+            "lowerCriticalVal": 1.159
           },
           "compute": "@/1000.0"
         },
@@ -415,8 +644,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in9_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 3.465,
-            "lowerCriticalVal": 3.135
+            "upperCriticalVal": 3.486,
+            "lowerCriticalVal": 3.154
           },
           "compute": "@/1000.0"
         },
@@ -445,8 +674,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in12_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 862.5,
-            "lowerCriticalVal": 637.5
+            "upperCriticalVal": 920.0,
+            "lowerCriticalVal": 712.0
           }
         },
         {
@@ -454,8 +683,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in13_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 885.0,
-            "lowerCriticalVal": 615.0
+            "upperCriticalVal": 944.0,
+            "lowerCriticalVal": 712.0
           }
         },
         {
@@ -463,8 +692,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in14_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 885.0,
-            "lowerCriticalVal": 615.0
+            "upperCriticalVal": 944.0,
+            "lowerCriticalVal": 712.0
           }
         },
         {
@@ -472,8 +701,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in15_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 885.0,
-            "lowerCriticalVal": 615.0
+            "upperCriticalVal": 944.0,
+            "lowerCriticalVal": 712.0
           }
         },
         {
@@ -481,8 +710,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in16_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 885.0,
-            "lowerCriticalVal": 615.0
+            "upperCriticalVal": 944.0,
+            "lowerCriticalVal": 712.0
           }
         },
         {
@@ -490,8 +719,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in17_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.566,
-            "lowerCriticalVal": 1.334
+            "upperCriticalVal": 1.555,
+            "lowerCriticalVal": 1.465
           },
           "compute": "@/1000.0"
         },
@@ -500,8 +729,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in18_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.566,
-            "lowerCriticalVal": 1.334
+            "upperCriticalVal": 1.555,
+            "lowerCriticalVal": 1.465
           },
           "compute": "@/1000.0"
         },
@@ -510,8 +739,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in19_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.566,
-            "lowerCriticalVal": 1.334
+            "upperCriticalVal": 1.555,
+            "lowerCriticalVal": 1.465
           },
           "compute": "@/1000.0"
         },
@@ -520,8 +749,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in20_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.566,
-            "lowerCriticalVal": 1.334
+            "upperCriticalVal": 1.555,
+            "lowerCriticalVal": 1.465
           },
           "compute": "@/1000.0"
         },
@@ -530,8 +759,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in21_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 900.0,
-            "lowerCriticalVal": 540.0
+            "upperCriticalVal": 806.4,
+            "lowerCriticalVal": 684.0
           }
         },
         {
@@ -539,8 +768,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in22_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 900.0,
-            "lowerCriticalVal": 540.0
+            "upperCriticalVal": 806.4,
+            "lowerCriticalVal": 684.0
           }
         },
         {
@@ -548,8 +777,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in23_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 900.0,
-            "lowerCriticalVal": 540.0
+            "upperCriticalVal": 806.4,
+            "lowerCriticalVal": 684.0
           }
         },
         {
@@ -557,8 +786,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_0/in24_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 900.0,
-            "lowerCriticalVal": 540.0
+            "upperCriticalVal": 806.4,
+            "lowerCriticalVal": 684.0
           }
         },
         {
@@ -567,7 +796,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 862.5,
-            "lowerCriticalVal": 637.5
+            "lowerCriticalVal": 712.5
           }
         },
         {
@@ -576,7 +805,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 862.5,
-            "lowerCriticalVal": 637.5
+            "lowerCriticalVal": 712.5
           }
         },
         {
@@ -585,7 +814,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 990.0,
-            "lowerCriticalVal": 810.0
+            "lowerCriticalVal": 855.0
           }
         },
         {
@@ -594,7 +823,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 990.0,
-            "lowerCriticalVal": 810.0
+            "lowerCriticalVal": 855.0
           }
         },
         {
@@ -603,7 +832,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 1.68,
-            "lowerCriticalVal": 1.32
+            "lowerCriticalVal": 1.425
           },
           "compute": "@/1000.0"
         },
@@ -613,7 +842,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 1.68,
-            "lowerCriticalVal": 1.32
+            "lowerCriticalVal": 1.425
           },
           "compute": "@/1000.0"
         },
@@ -622,8 +851,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in7_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -632,8 +861,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in8_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -642,8 +871,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in9_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -652,8 +881,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in10_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -662,8 +891,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in11_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -672,8 +901,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in12_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.545,
-            "lowerCriticalVal": 1.455
+            "upperCriticalVal": 1.574,
+            "lowerCriticalVal": 1.468
           },
           "compute": "@/1000.0"
         },
@@ -682,8 +911,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in13_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.236,
-            "lowerCriticalVal": 1.164
+            "upperCriticalVal": 1.264,
+            "lowerCriticalVal": 1.179
           },
           "compute": "@/1000.0"
         },
@@ -692,8 +921,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in14_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.236,
-            "lowerCriticalVal": 1.164
+            "upperCriticalVal": 1.264,
+            "lowerCriticalVal": 1.179
           },
           "compute": "@/1000.0"
         },
@@ -702,8 +931,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in15_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 927.0,
-            "lowerCriticalVal": 873.0
+            "upperCriticalVal": 946.4,
+            "lowerCriticalVal": 882.7
           }
         },
         {
@@ -711,8 +940,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in16_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 927.0,
-            "lowerCriticalVal": 873.0
+            "upperCriticalVal": 946.4,
+            "lowerCriticalVal": 882.7
           }
         },
         {
@@ -720,8 +949,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in17_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 927.0,
-            "lowerCriticalVal": 873.0
+            "upperCriticalVal": 946.4,
+            "lowerCriticalVal": 882.7
           }
         },
         {
@@ -729,8 +958,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in18_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 927.0,
-            "lowerCriticalVal": 873.0
+            "upperCriticalVal": 946.4,
+            "lowerCriticalVal": 882.7
           }
         },
         {
@@ -738,8 +967,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in19_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 824.0,
-            "lowerCriticalVal": 776.0
+            "upperCriticalVal": 842.4,
+            "lowerCriticalVal": 785.7
           }
         },
         {
@@ -747,8 +976,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_UCD90320_1/in20_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 824.0,
-            "lowerCriticalVal": 776.0
+            "upperCriticalVal": 842.4,
+            "lowerCriticalVal": 785.7
           }
         },
         {
@@ -757,7 +986,7 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 3.63,
-            "lowerCriticalVal": 2.97
+            "lowerCriticalVal": 3.135
           },
           "compute": "@/1000.0"
         },
